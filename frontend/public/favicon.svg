@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="hm-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17090b" />
+      <stop offset="100%" stop-color="#070709" />
+    </linearGradient>
+    <linearGradient id="hm-red" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f87171" />
+      <stop offset="50%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#b91c1c" />
+    </linearGradient>
+    <linearGradient id="hm-core" x1="26" y1="24" x2="38" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#fecaca" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#hm-bg)" stroke="#ef4444" stroke-opacity="0.35" stroke-width="2" />
+  <path
+    d="M32 11L49 20.8V43.2L32 53L15 43.2V20.8L32 11Z"
+    stroke="url(#hm-red)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+    fill="#ef4444"
+    fill-opacity="0.08"
+  />
+  <path
+    d="M23.5 23V41M40.5 23V41M23.5 32H40.5"
+    stroke="url(#hm-core)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="32" cy="11" r="2.6" fill="#ef4444" />
+  <circle cx="49" cy="20.8" r="2.4" fill="#ef4444" />
+  <circle cx="49" cy="43.2" r="2.4" fill="#ef4444" />
+  <circle cx="32" cy="53" r="2.6" fill="#ef4444" />
+  <circle cx="15" cy="43.2" r="2.4" fill="#ef4444" />
+  <circle cx="15" cy="20.8" r="2.4" fill="#ef4444" />
+  <circle cx="32" cy="32" r="3" fill="#ef4444" />
+</svg>
